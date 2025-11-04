@@ -23,7 +23,7 @@ export const pasteSlice = createSlice({
     
     },
     updateToPastes: (state,action) => {
-      const paste =action.payload
+      const paste = action.payload
       const index = state.pastes.findIndex((item) =>
       item._id === paste._id);
 
